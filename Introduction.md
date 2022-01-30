@@ -10,3 +10,5 @@ little to no effort for the user to use it.
 # Pic-To-Send
 Pic-To-Send is an iOS application that let users share pictures and messages with the others in real-time. 
 Multi-peer connectivity is the framework that allows users to make direct connections to those nearby.
+
+<img src="https://github.com/jyshnkr/PicToSend_G03_iOS_Project/blob/main/PicToSend/PicToSend/Assets.xcassets/Logo.imageset/PTS%20LOGO-1.png" width="250" height="250">
