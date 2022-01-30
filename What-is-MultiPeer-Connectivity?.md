@@ -1,0 +1,4 @@
+As per the official Apple documentation,
+> The Multipeer Connectivity framework supports the discovery of services provided by nearby devices and supports communicating with those services through message-based data, streaming data, and resources (such as files). In iOS, the framework uses infrastructure Wi-Fi networks, peer-to-peer Wi-Fi, and Bluetooth personal area networks for the underlying transport. In macOS and tvOS, it uses infrastructure Wi-Fi, peer-to-peer Wi-Fi, and Ethernet.
+
+In laymen terms, Multipeer connectivity is an iOS Framework that provides services to send and receive media/data from other nearby connections.
