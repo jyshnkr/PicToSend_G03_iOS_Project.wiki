@@ -8,3 +8,4 @@
 4. [Working Functionality](https://github.com/jyshnkr/PicToSend_G03_iOS_Project/wiki/Working-Mechanism)
 5. [Project Demonstration](https://github.com/jyshnkr/PicToSend_G03_iOS_Project/wiki/Project-Demonstration)
 6. [Run the Application](https://github.com/jyshnkr/PicToSend_G03_iOS_Project/wiki/Run-the-Application)
+7. [Project Team Members](https://github.com/jyshnkr/PicToSend_G03_iOS_Project/wiki/Project-Team)
