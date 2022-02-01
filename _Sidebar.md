@@ -5,6 +5,6 @@
    - [Prototype-A](https://github.com/jyshnkr/PicToSend_G03_iOS_Project/wiki/Prototype_A)
    - [Prototype-B](https://github.com/jyshnkr/PicToSend_G03_iOS_Project/wiki/Prototype_B)
    - [Prototype-C](https://github.com/jyshnkr/PicToSend_G03_iOS_Project/wiki/Prototype_C)
-4. [Working Functionality]()
+4. [Working Functionality](https://github.com/jyshnkr/PicToSend_G03_iOS_Project/wiki/Working-Mechanism)
 5. [Project Demonstration](https://github.com/jyshnkr/PicToSend_G03_iOS_Project/wiki/Project-Demonstration)
 6. [Run the Application](https://github.com/jyshnkr/PicToSend_G03_iOS_Project/wiki/Run-the-Application)
