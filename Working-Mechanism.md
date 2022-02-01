@@ -1,3 +1,9 @@
+> NOTE: A live demonstration of project has been recorded and added to the documentation. Please [Visit this page](https://github.com/jyshnkr/PicToSend_G03_iOS_Project/wiki/Project-Demonstration) to get a better idea.
+
+<p align="center">
+<h1 align="center"><b> Step-By-Step Walkthrough of the application </b></h1>
+</p>
+
 <p align="center">
 1. When user launches application, the app greets the user with launch screen Logo
 </p>
@@ -85,4 +91,5 @@
 <p align="center">
   <img class="center" src="https://github.com/jyshnkr/PicToSend_G03_iOS_Project/blob/main/Design_Prototypes/assets/PTS%20Message%20sent%20and%20received.png" width="1440px"  height="900px">
 </p>
+
 
